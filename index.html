@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Express - Painel Administrativo</title>
+  <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-white h-screen w-screen flex font-sans antialiased m-0 overflow-hidden">
+
+  <div id="painel-sistema" class="w-full h-full flex">
+    
+    <aside class="w-64 h-full bg-[#14284B] flex flex-col justify-between py-6 text-white shrink-0 shadow-lg transition-all">
+      <div class="flex flex-col gap-6 w-full">
+        <div class="px-6 flex items-center gap-4 h-12">
+          <span class="text-xs font-bold tracking-widest opacity-80 uppercase">EXPRESS</span>
+        </div>
+        
+        <nav class="flex flex-col gap-2 px-3">
+          <button id="nav-home" class="w-full h-12 rounded-xl flex items-center gap-4 px-4 text-sm font-medium text-left cursor-pointer transition-colors">
+            <span class="text-xl w-6 text-center">⌂</span><span>Home</span>
+          </button>
+          <button id="nav-rotas" class="w-full h-12 rounded-xl flex items-center gap-4 px-4 text-sm font-medium text-left cursor-pointer transition-colors">
+            <span class="text-xl w-6 text-center">➔</span><span>Rotas</span>
+          </button>
+          <button id="nav-motorista" class="w-full h-12 rounded-xl flex items-center gap-4 px-4 text-sm font-medium text-left cursor-pointer transition-colors">
+            <span class="text-xl w-6 text-center">📈</span><span>Motoristas</span>
+          </button>
+        </nav>
+      </div>
+
+      <div class="px-3">
+        <button id="nav-sair" class="w-full h-12 hover:bg-red-950/30 hover:text-red-400 rounded-xl flex items-center gap-4 px-4 text-sm font-medium text-neutral-300 cursor-pointer transition-colors text-left">
+          <span class="text-xl w-6 text-center">⎋</span><span>Sair</span>
+        </button>
+      </div>
+    </aside>
+
+    <div id="conteudo-dinamico" class="flex-1 h-full relative bg-white overflow-hidden">
+      </div>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

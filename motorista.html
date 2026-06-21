@@ -1,0 +1,59 @@
+<main class="w-full h-full p-8 md:p-12 box-border flex flex-col gap-6 overflow-y-auto absolute inset-0 bg-white">
+  
+  <header class="flex justify-between items-center max-w-6xl">
+    <h1 class="text-4xl font-bold text-[#14284B] tracking-wide">Motoristas</h1>
+  </header>
+
+  <section class="flex flex-col sm:flex-row items-center gap-4 mt-4 w-full max-w-6xl">
+    <div class="relative w-full sm:max-w-xs">
+      <span class="absolute inset-y-0 left-3 flex items-center text-neutral-400 text-sm">🔍</span>
+      <input type="text" placeholder="Pesquise um Motorista" class="w-full pl-9 pr-4 py-2 bg-white text-neutral-700 border border-neutral-300 rounded-lg text-sm focus:outline-none shadow-sm" />
+    </div>
+    <button id="btn-ir-cadastrar-motorista" class="bg-[#14284B] hover:bg-[#0D1C36] text-white font-medium px-6 py-2 rounded-lg text-sm shadow-sm cursor-pointer transition-colors">+ Novo Motorista</button>
+    <button class="w-full sm:w-auto bg-[#4267B2] hover:bg-[#365492] text-white font-medium px-8 py-2 rounded-lg text-sm shadow-sm cursor-pointer">Editar Motorista</button>
+  </section>
+
+  <section class="w-full max-w-6xl overflow-x-auto mt-4 border border-neutral-300 rounded-t-xl shadow-sm">
+    <table class="w-full border-collapse bg-white text-left text-xs">
+      <thead>
+        <tr class="bg-[#3B629B] text-white font-semibold text-center divide-x divide-white/20">
+          <th class="py-3 px-4 w-20">Id</th>
+          <th class="py-3 px-4 w-44">Nome</th>
+          <th class="py-3 px-4 w-28">Veículo</th>
+          <th class="py-3 px-4">Placa</th>
+        </tr>
+      </thead>
+      <tbody class="divide-y divide-neutral-400 text-neutral-800 text-center font-normal">
+        
+        <tr class="divide-x divide-neutral-400 hover:bg-neutral-50 transition-colors">
+          <td class="py-4 px-3 font-medium text-[#14284B]">1</td>
+          <td class="py-4 px-4 text-neutral-700 font-medium">Carlos Silva</td>
+          <td class="py-4 px-3 text-neutral-600 font-medium">Honda CG 160 Fan</td>
+          <td class="py-4 px-4 text-neutral-700 tracking-wider font-semibold">ABC-1234</td>
+        </tr>
+
+        <tr class="divide-x divide-neutral-400 hover:bg-neutral-50 transition-colors">
+          <td class="py-4 px-3 font-medium text-[#14284B]">2</td>
+          <td class="py-4 px-4 text-neutral-700 font-medium">Lucas Andrade</td>
+          <td class="py-4 px-3 text-neutral-600 font-medium">Yamaha YBR 150 Factor</td>
+          <td class="py-4 px-4 text-neutral-700 tracking-wider font-semibold">XYZ-5678</td>
+        </tr>
+
+        <tr class="divide-x divide-neutral-400 hover:bg-neutral-50 transition-colors">
+          <td class="py-4 px-3 font-medium text-[#14284B]">3</td>
+          <td class="py-4 px-4 text-neutral-700 font-medium">Marcos Souza</td>
+          <td class="py-4 px-3 text-neutral-600 font-medium">Honda Biz 125</td>
+          <td class="py-4 px-4 text-neutral-700 tracking-wider font-semibold">KJG-9012</td>
+        </tr>
+
+        <tr class="divide-x divide-neutral-400 hover:bg-neutral-50 transition-colors">
+          <td class="py-4 px-3 font-medium text-[#14284B]">4</td>
+          <td class="py-4 px-4 text-neutral-700 font-medium">Bruno Oliveira</td>
+          <td class="py-4 px-3 text-neutral-600 font-medium">Yamaha Fazer 250</td>
+          <td class="py-4 px-4 text-neutral-700 tracking-wider font-semibold">MHT-3456</td>
+        </tr>
+
+      </tbody>
+    </table>
+  </section>
+</main>

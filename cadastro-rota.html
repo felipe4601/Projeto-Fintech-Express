@@ -1,0 +1,21 @@
+<main class="w-full h-full flex justify-center items-center absolute inset-0 overflow-y-auto p-4 box-border">
+  <div class="w-full max-w-4xl bg-[#F1F1F1] rounded-2xl p-8 shadow-md border border-neutral-200/50 box-border">
+    <h1 class="text-3xl font-bold text-[#14284B] text-center mt-0 mb-6">Cadastro de Rota</h1>
+    <form class="w-full flex flex-col gap-4" onsubmit="return false;">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Franja:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+        <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Tipo Serviço:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+        <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Peso:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+      </div>
+      <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Expedidor:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+      <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Destinatário:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-end mt-2">
+        <div class="flex flex-col gap-1"><label class="text-xs font-semibold text-[#14284B]">Observações:</label><input type="text" class="w-full px-3 py-1.5 bg-white border border-neutral-300 rounded-lg text-sm" /></div>
+        <div class="grid grid-cols-2 gap-4">
+          <button type="button" id="btn-cancelar-rota" class="w-full bg-[#1C4E44] text-white font-medium py-2.5 px-4 rounded-xl text-sm border-none cursor-pointer">Voltar</button>
+          <button type="button" class="w-full bg-[#14284B] text-white font-medium py-2.5 px-4 rounded-xl text-sm border-none cursor-pointer">Próximo</button>
+        </div>
+      </div>
+    </form>
+  </div>
+</main>
